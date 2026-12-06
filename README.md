@@ -9,6 +9,8 @@ A modern, responsive landing page built as a front-end web development internshi
 - **Company:** CodTech IT Solutions
 - **Duration:** 4 Weeks
 - **Domain:** Frontend Web Development
+##LIVE WEBSITE
+ https://esowmiya991-cloud.github.io/Responsive-Landing-Page/
 
 ## Student Details
 
